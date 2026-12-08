@@ -276,3 +276,118 @@ footer {
   text-align: center;
   margin-top: 0;
 }
+
+main h2 {
+  color: var(--accent);
+  text-align: center;
+}
+
+
+.estado {
+  text-align: center;
+  color: var(--text-muted);
+  padding: 2rem 0;
+}
+
+.error {
+  color: #ff6b6b;
+}
+
+/* Login */
+.boton-secundario {
+  background: transparent !important;
+  color: var(--text-muted) !important;
+  font-weight: 400 !important;
+  text-decoration: underline;
+}
+
+.boton-salir {
+  background: transparent;
+  color: var(--text);
+  border: 1px solid var(--accent-soft);
+  border-radius: 6px;
+  padding: 0.3rem 0.8rem;
+  cursor: pointer;
+  font: inherit;
+}
+
+.boton-salir:hover {
+  border-color: var(--accent);
+}
+
+/* Gestión */
+.formulario .error {
+  font-size: 0.8rem;
+}
+
+.formulario .check {
+  flex-direction: row;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.lista-gestion {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  max-width: 800px;
+  margin: 1.5rem auto;
+  padding: 0 1rem;
+}
+
+.fila-gestion {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 1rem;
+  background: var(--card-bg);
+  border: 1px solid var(--accent-soft);
+  border-radius: 10px;
+  padding: 0.75rem 1rem;
+}
+
+.fila-gestion img {
+  width: 60px;
+  height: 60px;
+  object-fit: contain;
+}
+
+.fila-info {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  min-width: 180px;
+}
+
+.fila-info span {
+  color: var(--text-muted);
+  font-size: 0.9rem;
+}
+
+.fila-acciones {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.fila-acciones button {
+  background: var(--accent);
+  color: white;
+  border: none;
+  border-radius: 6px;
+  padding: 0.4rem 0.9rem;
+  cursor: pointer;
+}
+
+.fila-acciones .boton-peligro {
+  background: #c0392b;
+}
+
+.badge {
+  background: var(--accent);
+  color: white;
+  font-style: normal;
+  font-size: 0.75rem;
+  padding: 0.1rem 0.5rem;
+  border-radius: 999px;
+  margin-left: 0.4rem;
+}
