@@ -3,6 +3,7 @@ import { collection, getDocs, addDoc, updateDoc, deleteDoc, doc } from 'firebase
 import { db } from '../firebase/config'
 import FormProducto from '../components/FormProducto'
 import ListaProductos from '../components/ListaProductos'
+import GestionCupones from '../components/GestionCupones'
 
 function Gestion() {
   const [productos, setProductos] = useState([])
@@ -77,6 +78,7 @@ function Gestion() {
           onEliminar={eliminar}
         />
       )}
+      <GestionCupones />
     </section>
   )
 }
